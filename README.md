@@ -4,10 +4,9 @@
 
 
 
-
-
-
 AI Meeting Assistant 🎙️
+
+
 An AI-powered meeting and video intelligence application built with Python. It converts YouTube videos and local audio/video recordings into structured, searchable meeting insights.
 
 The application transcribes speech, generates summaries, extracts action items and decisions, and lets users ask questions about the transcript through a Retrieval-Augmented Generation (RAG) chatbot.
